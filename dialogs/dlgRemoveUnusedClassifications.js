@@ -82,9 +82,7 @@ async function removeSelected(selection) {
             await app.db.executeQueryAsync('DELETE FROM Lists WHERE IDListType IN (1,2,3,4) AND ID IN (' + classificationIds.join(',') + ') AND NOT EXISTS (SELECT 1 FROM ListsSongs s WHERE s.IDList=Lists.ID)');
         }
         try { uitools.refreshView(); } catch (ignored) {}
-        setBusy(false);
-        await reload();
-        UI.status.textContent = 'Cleanup finished. Values that became used were kept. Restart MediaMonkey if dropdowns have not refreshed.';
+        closeWindow();
     } catch (error) {
         setBusy(false);
         await reload();

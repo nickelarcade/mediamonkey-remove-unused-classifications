@@ -3,6 +3,7 @@ actions.removeUnusedClassifications = {
     execute: function () {
         uitools.openDialog('dlgRemoveUnusedClassifications', {
             show: true,
+            modal: true,
             notShared: true,
             title: 'Remove Unused Classifications'
         });
