@@ -4,7 +4,7 @@ A MediaMonkey 2024 add-on for reviewing and removing unused Tempo, Mood, Occasio
 
 ## Install and use
 
-Install `RemoveUnusedClassifications.mmip` through **Tools > Addons > Add**, then restart MediaMonkey. Open **File > Remove Unused Classifications**, below **Manage database**. Select the values to remove and confirm. The window closes after a successful cleanup. Nothing is selected initially. The list includes unused built-in choices, so keep any that you want to use later.
+Install `RemoveUnusedClassifications-1.1.1.mmip` through **Tools > Addons > Add**, then restart MediaMonkey. Open **File > Remove Unused Classifications**, below **Manage database**. Select the values to remove and confirm. The window closes after a successful cleanup. Nothing is selected initially. The list includes unused built-in choices, so keep any that you want to use later.
 
 The add-on checks the entire library and rechecks each value for track use when deleting. It removes database list entries, not media files or track tags. If a dropdown still shows a removed value, restart MediaMonkey. Back up your library before performing database maintenance.
 
