@@ -10,6 +10,10 @@ The add-on checks the entire library and rechecks each value for track use when 
 
 Designed for MediaMonkey 2024.2.2 and later. This add-on is independent of MediaMonkey's own Remove unused Attributes scan setting.
 
+![Find it in the file menu](menu.png)
+
+![Sample view of the interface](panel.png)
+
 ## Build
 
 Create a ZIP archive containing `info.json`, `actions_add.js`, and the `dialogs` directory at its root; rename the archive with the `.mmip` extension. The add-on ID remains the same as the earlier Remove Unused Attributes package to support upgrades.
