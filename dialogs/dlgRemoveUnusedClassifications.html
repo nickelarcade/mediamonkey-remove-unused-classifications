@@ -1,0 +1,24 @@
+<html class="dialog">
+<head>
+    <title>Remove Unused Classifications</title>
+    <script src="file:///mminit.js"></script>
+    <script src="dlgRemoveUnusedClassifications.js"></script>
+</head>
+<body data-posSaveName="dlgRemoveUnusedClassifications2024" data-defaultSize="680,600">
+    <div class="padding fill flex column hSeparatorTiny">
+        <div>Choose unused values to remove. Used values are never removed. Unused built-in choices appear here too.</div>
+        <div>Changes affect the whole library.</div>
+        <div style="margin: 8px 0">
+            <button type="button" data-id="selectAll">Select all</button>
+            <button type="button" data-id="selectNone">Select none</button>
+            <button type="button" data-id="refresh">Refresh</button>
+        </div>
+        <div data-id="entries" class="fill scrollable" style="border: 1px solid gray; padding: 8px"></div>
+        <div data-id="status" role="status" style="margin: 8px 0"></div>
+        <div data-control-class="Buttons">
+            <div data-id="btnRemove" data-position="opposite">Remove selected</div>
+            <div data-id="btnCancel">Close</div>
+        </div>
+    </div>
+</body>
+</html>
